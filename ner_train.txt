@@ -1,0 +1,3355 @@
+Show	O
+doctors	O
+in	O
+Hyderabad	B-CITY
+
+Schedule	O
+at	O
+Sir	B-HOSPITAL
+Ganga	I-HOSPITAL
+Ram	I-HOSPITAL
+
+Suresh	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Karan	B-DOCTOR
+
+Sonia	B-DOCTOR
+ka	O
+appointment	O
+
+Global	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+muje	O
+Dr	O
+Ali	B-DOCTOR
+chahiye	O
+
+Schedule	O
+at	O
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+muje	O
+Hussain	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Any	O
+hospital	O
+in	O
+Ahmedabad	B-CITY
+
+Is	O
+Dr	O
+Arjun	B-DOCTOR
+available	O
+today	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Suresh	B-DOCTOR
+
+Kolkata	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Dr	O
+Sneha	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Neha	B-DOCTOR
+
+Find	O
+Sterling	B-HOSPITAL
+in	O
+Jaipur	B-CITY
+
+Kamran	B-DOCTOR
+ka	O
+appointment	O
+
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+wala	O
+appointment	O
+
+Simran	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Is	O
+Dr	O
+Sneha	B-DOCTOR
+available	O
+today	O
+
+Manipal	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Vikram	B-DOCTOR
+Singh	I-DOCTOR
+se	O
+milna	O
+hai	O
+
+Test	B-HOSPITAL
+Hospital	I-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Show	O
+doctors	O
+in	O
+Delhi	B-CITY
+
+डॉ	O
+Pooja	B-DOCTOR
+चाहिए	O
+
+Find	O
+Dr	O
+Abjad	B-DOCTOR
+for	O
+me	O
+
+Imran	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Dr	O
+Faisal	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Neha	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+muje	O
+Priya	B-DOCTOR
+Sharma	I-DOCTOR
+ka	O
+chahiye	O
+
+KIMS	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Dr	O
+Rajesh	B-DOCTOR
+Kumar	I-DOCTOR
+Surat	B-CITY
+me	O
+hai	O
+kya	O
+
+muje	O
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Dr	O
+Karan	B-DOCTOR
+at	O
+Lilavati	B-HOSPITAL
+
+Sterling	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+muje	O
+Vikram	B-DOCTOR
+Singh	I-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+डॉ	O
+Junaid	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Nisha	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+muje	O
+Dr	O
+Priya	B-DOCTOR
+chahiye	O
+
+Find	O
+Dr	O
+Amit	B-DOCTOR
+for	O
+me	O
+
+Find	O
+Dr	O
+Mehta	B-DOCTOR
+for	O
+me	O
+
+Schedule	O
+at	O
+Test	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Hyderabad	B-CITY
+का	O
+अस्पताल	O
+
+Narayana	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+KIMS	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+डॉ	O
+Rajesh	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Any	O
+hospital	O
+in	O
+Hyderabad	B-CITY
+
+Care	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Deepa	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Dr	O
+Nisha	B-DOCTOR
+please	O
+
+Max	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Show	O
+doctors	O
+in	O
+Pune	B-CITY
+
+डॉ	O
+Deepa	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Dr	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+Hyderabad	B-CITY
+me	O
+hai	O
+kya	O
+
+Dr	O
+Simran	B-DOCTOR
+please	O
+
+Ahmedabad	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+डॉ	O
+Amit	B-DOCTOR
+चाहिए	O
+
+डॉ	O
+Mehta	B-DOCTOR
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+में	O
+
+Verma	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Deepa	B-DOCTOR
+
+Dr	O
+Aditya	B-DOCTOR
+please	O
+
+Find	O
+Dr	O
+Aditya	B-DOCTOR
+for	O
+me	O
+
+Sterling	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Narayana	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Sir	B-HOSPITAL
+Ganga	I-HOSPITAL
+Ram	I-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Find	O
+Dr	O
+Aditya	B-DOCTOR
+for	O
+me	O
+
+Kochi	B-CITY
+का	O
+अस्पताल	O
+
+Dr	O
+Verma	B-DOCTOR
+at	O
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Manipal	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Sterling	B-HOSPITAL
+
+Manipal	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Kolkata	B-CITY
+का	O
+अस्पताल	O
+
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Lilavati	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Nisha	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Schedule	O
+at	O
+Lilavati	B-HOSPITAL
+
+muje	O
+Simran	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Ali	B-DOCTOR
+
+Find	O
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+in	O
+Kochi	B-CITY
+
+Any	O
+hospital	O
+in	O
+Patna	B-CITY
+
+Aditya	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Find	O
+Fortis	B-HOSPITAL
+in	O
+Delhi	B-CITY
+
+Find	O
+Dr	O
+Hassan	B-DOCTOR
+for	O
+me	O
+
+डॉ	O
+Rahul	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Aditya	B-DOCTOR
+
+Jaipur	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Mehta	B-DOCTOR
+
+Alam	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+muje	O
+Khan	B-DOCTOR
+ka	O
+chahiye	O
+
+Imran	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Global	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Dr	O
+Rahul	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Sir	B-HOSPITAL
+Ganga	I-HOSPITAL
+Ram	I-HOSPITAL
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Ali	B-DOCTOR
+
+Find	O
+Dr	O
+Simran	B-DOCTOR
+for	O
+me	O
+
+Chennai	B-CITY
+का	O
+अस्पताल	O
+
+Dr	O
+Kamran	B-DOCTOR
+at	O
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+muje	O
+Dr	O
+Kamran	B-DOCTOR
+chahiye	O
+
+डॉ	O
+Verma	B-DOCTOR
+Medanta	B-HOSPITAL
+में	O
+
+Dr	O
+Hassan	B-DOCTOR
+please	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Global	B-HOSPITAL
+
+Delhi	B-CITY
+का	O
+अस्पताल	O
+
+Any	O
+hospital	O
+in	O
+Bangalore	B-CITY
+
+muje	O
+Hassan	B-DOCTOR
+ka	O
+chahiye	O
+
+Is	O
+Dr	O
+Sneha	B-DOCTOR
+available	O
+today	O
+
+Dr	O
+Sharma	B-DOCTOR
+please	O
+
+muje	O
+Aditya	B-DOCTOR
+ka	O
+chahiye	O
+
+Rajesh	B-DOCTOR
+Kumar	I-DOCTOR
+wala	O
+appointment	O
+
+Is	O
+Dr	O
+Suresh	B-DOCTOR
+available	O
+today	O
+
+Vikram	B-DOCTOR
+ka	O
+appointment	O
+
+Dr	O
+Simran	B-DOCTOR
+at	O
+Sterling	B-HOSPITAL
+
+Hussain	B-DOCTOR
+wala	O
+appointment	O
+
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+muje	O
+Sharma	B-DOCTOR
+ka	O
+chahiye	O
+
+muje	O
+Dr	O
+Abjad	B-DOCTOR
+chahiye	O
+
+Schedule	O
+at	O
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Any	O
+hospital	O
+in	O
+Mumbai	B-CITY
+
+Is	O
+Dr	O
+Ali	B-DOCTOR
+available	O
+today	O
+
+Schedule	O
+at	O
+Care	B-HOSPITAL
+
+Kamran	B-DOCTOR
+wala	O
+appointment	O
+
+डॉ	O
+Sneha	B-DOCTOR
+चाहिए	O
+
+Any	O
+hospital	O
+in	O
+Bhopal	B-CITY
+
+Find	O
+Dr	O
+Mehta	B-DOCTOR
+for	O
+me	O
+
+Indore	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Dr	O
+Sanjay	B-DOCTOR
+at	O
+Manipal	B-HOSPITAL
+
+Dr	O
+Ravi	B-DOCTOR
+Pune	B-CITY
+me	O
+hai	O
+kya	O
+
+Test	B-HOSPITAL
+Hospital	I-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Apollo	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Is	O
+Dr	O
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+available	O
+today	O
+
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+muje	O
+Simran	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+muje	O
+Dr	O
+Kamran	B-DOCTOR
+chahiye	O
+
+Dr	O
+Rajesh	B-DOCTOR
+Kumar	I-DOCTOR
+at	O
+Test	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Dr	O
+Hassan	B-DOCTOR
+at	O
+Fortis	B-HOSPITAL
+
+Schedule	O
+at	O
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+
+Is	O
+Dr	O
+Neha	B-DOCTOR
+available	O
+today	O
+
+डॉ	O
+Neha	B-DOCTOR
+चाहिए	O
+
+muje	O
+Aditya	B-DOCTOR
+ka	O
+chahiye	O
+
+Manipal	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+KIMS	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Hussain	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Any	O
+hospital	O
+in	O
+Pune	B-CITY
+
+Dr	O
+Anjali	B-DOCTOR
+Ahmedabad	B-CITY
+me	O
+hai	O
+kya	O
+
+Find	O
+Narayana	B-HOSPITAL
+in	O
+Lucknow	B-CITY
+
+Pooja	B-DOCTOR
+ka	O
+appointment	O
+
+Show	O
+doctors	O
+in	O
+Ahmedabad	B-CITY
+
+muje	O
+Hussain	B-DOCTOR
+ka	O
+chahiye	O
+
+डॉ	O
+Pooja	B-DOCTOR
+चाहिए	O
+
+Show	O
+doctors	O
+in	O
+Mumbai	B-CITY
+
+Medanta	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Dr	O
+Patel	B-DOCTOR
+please	O
+
+Amit	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Show	O
+doctors	O
+in	O
+Surat	B-CITY
+
+muje	O
+Pooja	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Find	O
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+in	O
+Hyderabad	B-CITY
+
+Medanta	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Find	O
+Dr	O
+Sneha	B-DOCTOR
+for	O
+me	O
+
+Find	O
+Care	B-HOSPITAL
+in	O
+Surat	B-CITY
+
+Dr	O
+Rajesh	B-DOCTOR
+please	O
+
+Dr	O
+Kavita	B-DOCTOR
+please	O
+
+Is	O
+Dr	O
+Sneha	B-DOCTOR
+available	O
+today	O
+
+Medanta	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Fortis	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Deepa	B-DOCTOR
+wala	O
+appointment	O
+
+Schedule	O
+at	O
+Test	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Care	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Dr	O
+Faisal	B-DOCTOR
+please	O
+
+Sir	B-HOSPITAL
+Ganga	I-HOSPITAL
+Ram	I-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+muje	O
+Khan	B-DOCTOR
+ka	O
+chahiye	O
+
+Bhopal	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Dr	O
+Abjad	B-DOCTOR
+please	O
+
+Schedule	O
+at	O
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Find	O
+AIIMS	B-HOSPITAL
+in	O
+Pune	B-CITY
+
+muje	O
+Pooja	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+डॉ	O
+Verma	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Global	B-HOSPITAL
+
+Gupta	B-DOCTOR
+ka	O
+appointment	O
+
+Show	O
+doctors	O
+in	O
+Bangalore	B-CITY
+
+Gupta	B-DOCTOR
+wala	O
+appointment	O
+
+Schedule	O
+at	O
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+muje	O
+Dr	O
+Vikram	B-DOCTOR
+chahiye	O
+
+Meera	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Schedule	O
+at	O
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+
+Dr	O
+Junaid	B-DOCTOR
+at	O
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+
+Show	O
+doctors	O
+in	O
+Bangalore	B-CITY
+
+muje	O
+Dr	O
+Meera	B-DOCTOR
+chahiye	O
+
+Max	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Is	O
+Dr	O
+Ali	B-DOCTOR
+available	O
+today	O
+
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Schedule	O
+at	O
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Is	O
+Dr	O
+Vikram	B-DOCTOR
+available	O
+today	O
+
+Apollo	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Junaid	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+muje	O
+Simran	B-DOCTOR
+ka	O
+chahiye	O
+
+डॉ	O
+Ahmed	B-DOCTOR
+Care	B-HOSPITAL
+में	O
+
+Narayana	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Imran	B-DOCTOR
+wala	O
+appointment	O
+
+Dr	O
+Suresh	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Gupta	B-DOCTOR
+
+muje	O
+Priya	B-DOCTOR
+Sharma	I-DOCTOR
+ka	O
+chahiye	O
+
+Any	O
+hospital	O
+in	O
+Patna	B-CITY
+
+Jupiter	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Global	B-HOSPITAL
+
+muje	O
+Hassan	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Narayana	B-HOSPITAL
+
+Pune	B-CITY
+का	O
+अस्पताल	O
+
+Fortis	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+muje	O
+Dr	O
+Priya	B-DOCTOR
+Sharma	I-DOCTOR
+chahiye	O
+
+Nisha	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Find	O
+Care	B-HOSPITAL
+in	O
+Hyderabad	B-CITY
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Manipal	B-HOSPITAL
+
+Is	O
+Dr	O
+Ahmed	B-DOCTOR
+available	O
+today	O
+
+डॉ	O
+Junaid	B-DOCTOR
+चाहिए	O
+
+Simran	B-DOCTOR
+ka	O
+appointment	O
+
+Bangalore	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+muje	O
+Dr	O
+Vikram	B-DOCTOR
+Singh	I-DOCTOR
+chahiye	O
+
+Find	O
+Dr	O
+Khan	B-DOCTOR
+for	O
+me	O
+
+Priya	B-DOCTOR
+wala	O
+appointment	O
+
+Dr	O
+Hassan	B-DOCTOR
+at	O
+Max	B-HOSPITAL
+
+Show	O
+doctors	O
+in	O
+Indore	B-CITY
+
+muje	O
+Verma	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Suresh	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Dr	O
+Ravi	B-DOCTOR
+please	O
+
+डॉ	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Imran	B-DOCTOR
+
+Ahmedabad	B-CITY
+का	O
+अस्पताल	O
+
+Dr	O
+Anjali	B-DOCTOR
+Delhi	B-CITY
+me	O
+hai	O
+kya	O
+
+Rajesh	B-DOCTOR
+Kumar	I-DOCTOR
+wala	O
+appointment	O
+
+AIIMS	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Dr	O
+Kamran	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+डॉ	O
+Imran	B-DOCTOR
+Manipal	B-HOSPITAL
+में	O
+
+muje	O
+Dr	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+chahiye	O
+
+Simran	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Manipal	B-HOSPITAL
+
+Dr	O
+Verma	B-DOCTOR
+Nagpur	B-CITY
+me	O
+hai	O
+kya	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Ali	B-DOCTOR
+
+Find	O
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+in	O
+Kochi	B-CITY
+
+Surat	B-CITY
+का	O
+अस्पताल	O
+
+Chennai	B-CITY
+का	O
+अस्पताल	O
+
+डॉ	O
+Patel	B-DOCTOR
+Sterling	B-HOSPITAL
+में	O
+
+Junaid	B-DOCTOR
+ka	O
+appointment	O
+
+Jupiter	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+डॉ	O
+Vikram	B-DOCTOR
+Singh	I-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Find	O
+Dr	O
+Mehta	B-DOCTOR
+for	O
+me	O
+
+Kamran	B-DOCTOR
+ka	O
+appointment	O
+
+Patna	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+डॉ	O
+Hassan	B-DOCTOR
+चाहिए	O
+
+Hassan	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Show	O
+doctors	O
+in	O
+Surat	B-CITY
+
+Narayana	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Jupiter	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Dr	O
+Singh	B-DOCTOR
+please	O
+
+Amit	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Dr	O
+Khan	B-DOCTOR
+please	O
+
+Sterling	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Schedule	O
+at	O
+AIIMS	B-HOSPITAL
+
+Suresh	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Any	O
+hospital	O
+in	O
+Ahmedabad	B-CITY
+
+Max	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+muje	O
+Anita	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+muje	O
+Dr	O
+Rajesh	B-DOCTOR
+Kumar	I-DOCTOR
+chahiye	O
+
+Manipal	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+डॉ	O
+Meera	B-DOCTOR
+Global	B-HOSPITAL
+में	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Verma	B-DOCTOR
+
+Dr	O
+Sanjay	B-DOCTOR
+at	O
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Dr	O
+Anita	B-DOCTOR
+please	O
+
+Ahmed	B-DOCTOR
+ka	O
+appointment	O
+
+Medanta	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Suresh	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+muje	O
+Rahul	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Lilavati	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+डॉ	O
+Faisal	B-DOCTOR
+चाहिए	O
+
+Apollo	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Find	O
+Lilavati	B-HOSPITAL
+in	O
+Lucknow	B-CITY
+
+Dr	O
+Gupta	B-DOCTOR
+Mumbai	B-CITY
+me	O
+hai	O
+kya	O
+
+Simran	B-DOCTOR
+wala	O
+appointment	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Kamran	B-DOCTOR
+
+Apollo	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Pooja	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Rakesh	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Pooja	B-DOCTOR
+
+डॉ	O
+Kamran	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Lilavati	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+muje	O
+Pooja	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+
+Is	O
+Dr	O
+Rahul	B-DOCTOR
+available	O
+today	O
+
+muje	O
+Dr	O
+Ali	B-DOCTOR
+chahiye	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Fortis	B-HOSPITAL
+
+Find	O
+Dr	O
+Mehta	B-DOCTOR
+for	O
+me	O
+
+Any	O
+hospital	O
+in	O
+Kochi	B-CITY
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Jupiter	B-HOSPITAL
+
+Find	O
+Medanta	B-HOSPITAL
+in	O
+Ahmedabad	B-CITY
+
+Vikram	B-DOCTOR
+Singh	I-DOCTOR
+ka	O
+appointment	O
+
+डॉ	O
+Rajesh	B-DOCTOR
+चाहिए	O
+
+Alam	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Nagpur	B-CITY
+का	O
+अस्पताल	O
+
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Aditya	B-DOCTOR
+ka	O
+appointment	O
+
+Kolkata	B-CITY
+का	O
+अस्पताल	O
+
+डॉ	O
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+Sterling	B-HOSPITAL
+में	O
+
+Dr	O
+Sanjay	B-DOCTOR
+Nagpur	B-CITY
+me	O
+hai	O
+kya	O
+
+Apollo	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Dr	O
+Alam	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Anjali	B-DOCTOR
+ka	O
+appointment	O
+
+Rajesh	B-DOCTOR
+Kumar	I-DOCTOR
+se	O
+milna	O
+hai	O
+
+muje	O
+Abjad	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+डॉ	O
+Rahul	B-DOCTOR
+Lilavati	B-HOSPITAL
+में	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Anjali	B-DOCTOR
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Amit	B-DOCTOR
+
+Narayana	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Dr	O
+Sharma	B-DOCTOR
+please	O
+
+डॉ	O
+Pooja	B-DOCTOR
+Medanta	B-HOSPITAL
+में	O
+
+Is	O
+Dr	O
+Priya	B-DOCTOR
+available	O
+today	O
+
+Lilavati	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Kochi	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Dr	O
+Khan	B-DOCTOR
+please	O
+
+डॉ	O
+Kavita	B-DOCTOR
+Sterling	B-HOSPITAL
+में	O
+
+Pooja	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Max	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+डॉ	O
+Junaid	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+डॉ	O
+Kamran	B-DOCTOR
+चाहिए	O
+
+Dr	O
+Junaid	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Nagpur	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Dr	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Find	O
+Dr	O
+Meera	B-DOCTOR
+for	O
+me	O
+
+Is	O
+Dr	O
+Suresh	B-DOCTOR
+available	O
+today	O
+
+Gupta	B-DOCTOR
+ka	O
+appointment	O
+
+Dr	O
+Junaid	B-DOCTOR
+Jaipur	B-CITY
+me	O
+hai	O
+kya	O
+
+Ali	B-DOCTOR
+wala	O
+appointment	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Aditya	B-DOCTOR
+
+Find	O
+Dr	O
+Aditya	B-DOCTOR
+for	O
+me	O
+
+Ravi	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Kochi	B-CITY
+का	O
+अस्पताल	O
+
+डॉ	O
+Khan	B-DOCTOR
+चाहिए	O
+
+Mumbai	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+muje	O
+Dr	O
+Sneha	B-DOCTOR
+chahiye	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Amit	B-DOCTOR
+
+muje	O
+Dr	O
+Deepa	B-DOCTOR
+chahiye	O
+
+Dr	O
+Anjali	B-DOCTOR
+Bangalore	B-CITY
+me	O
+hai	O
+kya	O
+
+Amit	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Show	O
+doctors	O
+in	O
+Bhopal	B-CITY
+
+Care	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Anita	B-DOCTOR
+wala	O
+appointment	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Vikram	B-DOCTOR
+Singh	I-DOCTOR
+
+Schedule	O
+at	O
+Max	B-HOSPITAL
+
+Any	O
+hospital	O
+in	O
+Chennai	B-CITY
+
+muje	O
+Verma	B-DOCTOR
+ka	O
+chahiye	O
+
+muje	O
+Alam	B-DOCTOR
+ka	O
+chahiye	O
+
+Imran	B-DOCTOR
+wala	O
+appointment	O
+
+Dr	O
+Priya	B-DOCTOR
+at	O
+Manipal	B-HOSPITAL
+
+Rakesh	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+muje	O
+Sharma	B-DOCTOR
+ka	O
+chahiye	O
+
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Schedule	O
+at	O
+Fortis	B-HOSPITAL
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Aditya	B-DOCTOR
+
+Dr	O
+Rakesh	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Kavita	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Show	O
+doctors	O
+in	O
+Kochi	B-CITY
+
+Indore	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Kamran	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Medanta	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Bhopal	B-CITY
+का	O
+अस्पताल	O
+
+Dr	O
+Arjun	B-DOCTOR
+at	O
+Lilavati	B-HOSPITAL
+
+डॉ	O
+Deepa	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Dr	O
+Hussain	B-DOCTOR
+please	O
+
+Singh	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Narayana	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Ahmedabad	B-CITY
+का	O
+अस्पताल	O
+
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Kochi	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Is	O
+Dr	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+available	O
+today	O
+
+Dr	O
+Junaid	B-DOCTOR
+at	O
+Medanta	B-HOSPITAL
+
+Find	O
+Sterling	B-HOSPITAL
+in	O
+Kochi	B-CITY
+
+डॉ	O
+Nisha	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Vikram	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Pune	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Nisha	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+डॉ	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Hussain	B-DOCTOR
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+wala	O
+appointment	O
+
+Dr	O
+Hassan	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+muje	O
+Rajesh	B-DOCTOR
+Kumar	I-DOCTOR
+ka	O
+chahiye	O
+
+muje	O
+Kavita	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Care	B-HOSPITAL
+
+Dr	O
+Hassan	B-DOCTOR
+Chennai	B-CITY
+me	O
+hai	O
+kya	O
+
+Medanta	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Schedule	O
+at	O
+Manipal	B-HOSPITAL
+
+Find	O
+Sterling	B-HOSPITAL
+in	O
+Bhopal	B-CITY
+
+Show	O
+doctors	O
+in	O
+Patna	B-CITY
+
+AIIMS	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Sterling	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Nisha	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Lilavati	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Kavita	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Lucknow	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Rakesh	B-DOCTOR
+ka	O
+appointment	O
+
+Dr	O
+Sonia	B-DOCTOR
+at	O
+Fortis	B-HOSPITAL
+
+Mehta	B-DOCTOR
+wala	O
+appointment	O
+
+Dr	O
+Rahul	B-DOCTOR
+please	O
+
+Dr	O
+Anjali	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Care	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Jupiter	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Nagpur	B-CITY
+का	O
+अस्पताल	O
+
+डॉ	O
+Sharma	B-DOCTOR
+चाहिए	O
+
+Dr	O
+Meera	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+muje	O
+Vikram	B-DOCTOR
+Singh	I-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+muje	O
+Sonia	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Dr	O
+Imran	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+डॉ	O
+Alam	B-DOCTOR
+Jupiter	B-HOSPITAL
+में	O
+
+डॉ	O
+Ali	B-DOCTOR
+Medanta	B-HOSPITAL
+में	O
+
+Verma	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Singh	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Apollo	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Any	O
+hospital	O
+in	O
+Patna	B-CITY
+
+Dr	O
+Ravi	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Chennai	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Sterling	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Meera	B-DOCTOR
+
+Is	O
+Dr	O
+Rajesh	B-DOCTOR
+Kumar	I-DOCTOR
+available	O
+today	O
+
+Medanta	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Narayana	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Lilavati	B-HOSPITAL
+
+Ahmedabad	B-CITY
+का	O
+अस्पताल	O
+
+Kamran	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Any	O
+hospital	O
+in	O
+Jaipur	B-CITY
+
+Care	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Any	O
+hospital	O
+in	O
+Pune	B-CITY
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Pooja	B-DOCTOR
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Faisal	B-DOCTOR
+
+डॉ	O
+Faisal	B-DOCTOR
+चाहिए	O
+
+Find	O
+Fortis	B-HOSPITAL
+in	O
+Jaipur	B-CITY
+
+Vikram	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Find	O
+Dr	O
+Khan	B-DOCTOR
+for	O
+me	O
+
+muje	O
+Nisha	B-DOCTOR
+ka	O
+chahiye	O
+
+Lilavati	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Khan	B-DOCTOR
+ka	O
+appointment	O
+
+Narayana	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Nagpur	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+डॉ	O
+Hussain	B-DOCTOR
+चाहिए	O
+
+Hyderabad	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Priya	B-DOCTOR
+Sharma	I-DOCTOR
+ka	O
+appointment	O
+
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Care	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+muje	O
+Pooja	B-DOCTOR
+ka	O
+chahiye	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Simran	B-DOCTOR
+
+Dr	O
+Rahul	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Simran	B-DOCTOR
+
+Schedule	O
+at	O
+Max	B-HOSPITAL
+
+Surat	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Show	O
+doctors	O
+in	O
+Lucknow	B-CITY
+
+Any	O
+hospital	O
+in	O
+Lucknow	B-CITY
+
+Find	O
+Test	B-HOSPITAL
+Hospital	I-HOSPITAL
+in	O
+Ahmedabad	B-CITY
+
+डॉ	O
+Anjali	B-DOCTOR
+Fortis	B-HOSPITAL
+में	O
+
+Find	O
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+in	O
+Nagpur	B-CITY
+
+Abjad	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+se	O
+milna	O
+hai	O
+
+Dr	O
+Amit	B-DOCTOR
+Patna	B-CITY
+me	O
+hai	O
+kya	O
+
+Find	O
+Dr	O
+Sanjay	B-DOCTOR
+for	O
+me	O
+
+Sir	B-HOSPITAL
+Ganga	I-HOSPITAL
+Ram	I-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Medanta	B-HOSPITAL
+
+Narayana	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Patel	B-DOCTOR
+
+Dr	O
+Kamran	B-DOCTOR
+at	O
+Care	B-HOSPITAL
+
+Rakesh	B-DOCTOR
+wala	O
+appointment	O
+
+Dr	O
+Hassan	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Dr	O
+Junaid	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+डॉ	O
+Anjali	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Narayana	B-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+डॉ	O
+Rakesh	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+डॉ	O
+Hassan	B-DOCTOR
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+में	O
+
+Any	O
+hospital	O
+in	O
+Surat	B-CITY
+
+Any	O
+hospital	O
+in	O
+Kochi	B-CITY
+
+Dr	O
+Verma	B-DOCTOR
+at	O
+Sir	B-HOSPITAL
+Ganga	I-HOSPITAL
+Ram	I-HOSPITAL
+
+muje	O
+Pooja	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Nagpur	B-CITY
+का	O
+अस्पताल	O
+
+Rakesh	B-DOCTOR
+wala	O
+appointment	O
+
+डॉ	O
+Amit	B-DOCTOR
+चाहिए	O
+
+Sir	B-HOSPITAL
+Ganga	I-HOSPITAL
+Ram	I-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Global	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Suresh	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Is	O
+Dr	O
+Amit	B-DOCTOR
+available	O
+today	O
+
+Priya	B-DOCTOR
+Sharma	I-DOCTOR
+ka	O
+appointment	O
+
+Kolkata	B-CITY
+का	O
+अस्पताल	O
+
+Find	O
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+in	O
+Nagpur	B-CITY
+
+Anjali	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Find	O
+Medanta	B-HOSPITAL
+in	O
+Patna	B-CITY
+
+डॉ	O
+Kamran	B-DOCTOR
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+में	O
+
+Is	O
+Dr	O
+Rahul	B-DOCTOR
+available	O
+today	O
+
+Rajesh	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Medanta	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Imran	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Any	O
+hospital	O
+in	O
+Bhopal	B-CITY
+
+Priya	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+Rahul	B-DOCTOR
+wala	O
+appointment	O
+
+डॉ	O
+Hussain	B-DOCTOR
+चाहिए	O
+
+Bangalore	B-CITY
+का	O
+अस्पताल	O
+
+muje	O
+Rakesh	B-DOCTOR
+ka	O
+chahiye	O
+
+डॉ	O
+Meera	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Schedule	O
+at	O
+Fortis	B-HOSPITAL
+
+Dr	O
+Ravi	B-DOCTOR
+Ahmedabad	B-CITY
+me	O
+hai	O
+kya	O
+
+Show	O
+doctors	O
+in	O
+Kolkata	B-CITY
+
+Alam	B-DOCTOR
+ka	O
+appointment	O
+
+Any	O
+hospital	O
+in	O
+Kochi	B-CITY
+
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+AIIMS	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+se	O
+milna	O
+hai	O
+
+Find	O
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+in	O
+Kolkata	B-CITY
+
+Any	O
+hospital	O
+in	O
+Nagpur	B-CITY
+
+Find	O
+Fortis	B-HOSPITAL
+in	O
+Kochi	B-CITY
+
+Apollo	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+AIIMS	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Fortis	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+डॉ	O
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+में	O
+
+डॉ	O
+Sanjay	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Dr	O
+Hassan	B-DOCTOR
+please	O
+
+Ahmedabad	B-CITY
+का	O
+अस्पताल	O
+
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+डॉ	O
+Gupta	B-DOCTOR
+चाहिए	O
+
+Find	O
+Dr	O
+Rahul	B-DOCTOR
+for	O
+me	O
+
+Show	O
+doctors	O
+in	O
+Jaipur	B-CITY
+
+Find	O
+Dr	O
+Hussain	B-DOCTOR
+for	O
+me	O
+
+Alam	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+muje	O
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+ka	O
+chahiye	O
+
+Show	O
+doctors	O
+in	O
+Pune	B-CITY
+
+Dr	O
+Priya	B-DOCTOR
+Mumbai	B-CITY
+me	O
+hai	O
+kya	O
+
+Sonia	B-DOCTOR
+se	O
+milna	O
+hai	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Simran	B-DOCTOR
+
+muje	O
+Verma	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+Kolkata	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+Dr	O
+Amit	B-DOCTOR
+at	O
+Fortis	B-HOSPITAL
+
+Dr	O
+Rahul	B-DOCTOR
+Bhopal	B-CITY
+me	O
+hai	O
+kya	O
+
+Jupiter	B-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+Show	O
+doctors	O
+in	O
+Surat	B-CITY
+
+Show	O
+doctors	O
+in	O
+Surat	B-CITY
+
+डॉ	O
+Mehta	B-DOCTOR
+KIMS	B-HOSPITAL
+में	O
+
+muje	O
+Dr	O
+Karan	B-DOCTOR
+chahiye	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Priya	B-DOCTOR
+Sharma	I-DOCTOR
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Find	O
+Dr	O
+Ahmed	B-DOCTOR
+for	O
+me	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Imran	B-DOCTOR
+
+Care	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Kamran	B-DOCTOR
+ka	O
+appointment	O
+
+Dr	O
+Kavita	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Meera	B-DOCTOR
+
+Dr	O
+Kavita	B-DOCTOR
+at	O
+Lilavati	B-HOSPITAL
+
+Dr	O
+Anita	B-DOCTOR
+at	O
+AIIMS	B-HOSPITAL
+
+Dr	O
+Karan	B-DOCTOR
+Nagpur	B-CITY
+me	O
+hai	O
+kya	O
+
+General	B-HOSPITAL
+Hospital	I-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+डॉ	O
+Sonia	B-DOCTOR
+चाहिए	O
+
+Manipal	B-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+muje	O
+Verma	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Schedule	O
+at	O
+Apollo	B-HOSPITAL
+
+डॉ	O
+Anjali	B-DOCTOR
+चाहिए	O
+
+Dr	O
+Rakesh	B-DOCTOR
+Bangalore	B-CITY
+me	O
+hai	O
+kya	O
+
+Lilavati	B-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Is	O
+Dr	O
+Vikram	B-DOCTOR
+Singh	I-DOCTOR
+available	O
+today	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Kavita	B-DOCTOR
+
+Neha	B-DOCTOR
+Gupta	I-DOCTOR
+se	O
+milna	O
+hai	O
+
+Find	O
+Dr	O
+Gupta	B-DOCTOR
+for	O
+me	O
+
+डॉ	O
+Deepa	B-DOCTOR
+AIIMS	B-HOSPITAL
+में	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Khan	B-DOCTOR
+
+Test	B-HOSPITAL
+Hospital	I-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+डॉ	O
+Neha	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+muje	O
+Dr	O
+Nisha	B-DOCTOR
+chahiye	O
+
+Show	O
+doctors	O
+in	O
+Ahmedabad	B-CITY
+
+muje	O
+Abjad	B-DOCTOR
+ka	O
+chahiye	O
+
+डॉ	O
+Karan	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+Dr	O
+Ravi	B-DOCTOR
+Kochi	B-CITY
+me	O
+hai	O
+kya	O
+
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+ke	O
+doctors	O
+dikhao	O
+
+Dr	O
+Hussain	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Arjun	B-DOCTOR
+
+Test	B-HOSPITAL
+Hospital	I-HOSPITAL
+में	O
+बुक	O
+करो	O
+
+Apollo	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+muje	O
+Anjali	B-DOCTOR
+ka	O
+chahiye	O
+
+डॉ	O
+Verma	B-DOCTOR
+Sir	B-HOSPITAL
+Ganga	I-HOSPITAL
+Ram	I-HOSPITAL
+में	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Singh	B-DOCTOR
+
+City	B-HOSPITAL
+Hospital	I-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+Aditya	B-DOCTOR
+ka	O
+schedule	O
+batao	O
+
+Dr	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+please	O
+
+Columbia	B-HOSPITAL
+Asia	I-HOSPITAL
+me	O
+appointment	O
+lo	O
+
+डॉ	O
+Rakesh	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+muje	O
+Dr	O
+Aditya	B-DOCTOR
+chahiye	O
+
+I	O
+need	O
+a	O
+doctor	O
+at	O
+Sterling	B-HOSPITAL
+
+डॉ	O
+Anita	B-DOCTOR
+Care	B-HOSPITAL
+में	O
+
+Is	O
+Dr	O
+Hussain	B-DOCTOR
+available	O
+today	O
+
+Dr	O
+Rahul	B-DOCTOR
+Surat	B-CITY
+me	O
+hai	O
+kya	O
+
+I	O
+want	O
+to	O
+book	O
+Dr	O
+Amit	B-DOCTOR
+
+डॉ	O
+Ali	B-DOCTOR
+चाहिए	O
+
+muje	O
+Dr	O
+Abjad	B-DOCTOR
+Karimi	I-DOCTOR
+chahiye	O
+
+Neha	B-DOCTOR
+wala	O
+appointment	O
+
+Dr	O
+Deepa	B-DOCTOR
+Jaipur	B-CITY
+me	O
+hai	O
+kya	O
+
+Dr	O
+Vikram	B-DOCTOR
+at	O
+Jupiter	B-HOSPITAL
+
+Rakesh	B-DOCTOR
+wala	O
+appointment	O
+
+Dr	O
+Sharma	B-DOCTOR
+ka	O
+appointment	O
+book	O
+karo	O
+
+Hyderabad	B-CITY
+me	O
+hospital	O
+dhundo	O
+
+muje	O
+Dr	O
+Aditya	B-DOCTOR
+chahiye	O
+
+Jupiter	B-HOSPITAL
+के	O
+डॉक्टर	O
+दिखाओ	O
+
+डॉ	O
+Priya	B-DOCTOR
+का	O
+अपॉइंटमेंट	O
+
+muje	O
+Rahul	B-DOCTOR
+ko	O
+dikhana	O
+hai	O
+
+Priya	B-DOCTOR
+ka	O
+appointment	O
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Patel	B-DOCTOR
+
+Schedule	O
+at	O
+Global	B-HOSPITAL
+
+Book	O
+appointment	O
+with	O
+Dr	O
+Junaid	B-DOCTOR
+
+muje	O
+Dr	O
+Hassan	B-DOCTOR
+chahiye	O
+
+Hussain	B-DOCTOR
+से	O
+मिलना	O
+है	O
+
+Rainbow	B-HOSPITAL
+Hospital	I-HOSPITAL
+hospital	O
+me	O
+book	O
+karo	O
+
+Anjali	B-DOCTOR
+se	O
+milna	O
+hai	O
+

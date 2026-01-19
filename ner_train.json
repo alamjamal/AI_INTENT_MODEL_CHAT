@@ -1,0 +1,9192 @@
+[
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Hyderabad"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Sir",
+      "Ganga",
+      "Ram"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Suresh",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Karan"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Sonia",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Global",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Ali",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "City",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Hussain",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Ahmedabad"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Arjun",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Suresh"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Kolkata",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Sneha",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Neha"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Sterling",
+      "in",
+      "Jaipur"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Kamran",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Abjad",
+      "Karimi",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Simran",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Sneha",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Manipal",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Vikram",
+      "Singh",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Test",
+      "Hospital",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Delhi"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Pooja",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Abjad",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Imran",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Faisal",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Neha",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Priya",
+      "Sharma",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "KIMS",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rajesh",
+      "Kumar",
+      "Surat",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Neha",
+      "Gupta",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Karan",
+      "at",
+      "Lilavati"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Sterling",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Vikram",
+      "Singh",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Junaid",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nisha",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Priya",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Amit",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Mehta",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Test",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Hyderabad",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "KIMS",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Rajesh",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Hyderabad"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Care",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Deepa",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Nisha",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Max",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Pune"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Deepa",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Abjad",
+      "Karimi",
+      "Hyderabad",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Simran",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Ahmedabad",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Amit",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Mehta",
+      "General",
+      "Hospital",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Verma",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Deepa"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Aditya",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Aditya",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sterling",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sir",
+      "Ganga",
+      "Ram",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Aditya",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kochi",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Verma",
+      "at",
+      "General",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Manipal",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Sterling"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Manipal",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kolkata",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Neha",
+      "Gupta",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Lilavati",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nisha",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Lilavati"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Simran",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Ali"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Rainbow",
+      "Hospital",
+      "in",
+      "Kochi"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Patna"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Aditya",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Fortis",
+      "in",
+      "Delhi"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Hassan",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Rahul",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Columbia",
+      "Asia"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Aditya"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Jaipur",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Mehta"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Alam",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Khan",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Imran",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Global",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rahul",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Sir",
+      "Ganga",
+      "Ram"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Neha",
+      "Gupta"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Ali"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Simran",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Chennai",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Kamran",
+      "at",
+      "Columbia",
+      "Asia"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Columbia",
+      "Asia",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Kamran",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Verma",
+      "Medanta",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hassan",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Global"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Delhi",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Bangalore"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Hassan",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Sneha",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Sharma",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Aditya",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rajesh",
+      "Kumar",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Suresh",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Vikram",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Simran",
+      "at",
+      "Sterling"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Hussain",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "General",
+      "Hospital",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Sharma",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Abjad",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Rainbow",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Mumbai"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Ali",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Care"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Kamran",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Sneha",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Bhopal"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Mehta",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Indore",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Sanjay",
+      "at",
+      "Manipal"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Ravi",
+      "Pune",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Test",
+      "Hospital",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Apollo",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Neha",
+      "Gupta",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "General",
+      "Hospital",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Simran",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Kamran",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rajesh",
+      "Kumar",
+      "at",
+      "Test",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hassan",
+      "at",
+      "Fortis"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Columbia",
+      "Asia"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Neha",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Neha",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Aditya",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Manipal",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Neha",
+      "Gupta",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "KIMS",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Hussain",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Pune"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Anjali",
+      "Ahmedabad",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Narayana",
+      "in",
+      "Lucknow"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Pooja",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Ahmedabad"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Hussain",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Pooja",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Mumbai"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Medanta",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Patel",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Amit",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Surat"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Pooja",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Rainbow",
+      "Hospital",
+      "in",
+      "Hyderabad"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Medanta",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Sneha",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Care",
+      "in",
+      "Surat"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rajesh",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Kavita",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Sneha",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Medanta",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Fortis",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Deepa",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Test",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Care",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Faisal",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sir",
+      "Ganga",
+      "Ram",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Khan",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Bhopal",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Abjad",
+      "Karimi",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Abjad",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "City",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "AIIMS",
+      "in",
+      "Pune"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Pooja",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Verma",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Global"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Gupta",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Bangalore"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Gupta",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "General",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Vikram",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Meera",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Columbia",
+      "Asia"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Junaid",
+      "at",
+      "Columbia",
+      "Asia"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Bangalore"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Meera",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Max",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Ali",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "General",
+      "Hospital",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "City",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Vikram",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Apollo",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Junaid",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Simran",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Ahmed",
+      "Care",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Imran",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Suresh",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Gupta"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Priya",
+      "Sharma",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Patna"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Jupiter",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Global"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Hassan",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Narayana"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Pune",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Fortis",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Priya",
+      "Sharma",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nisha",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Care",
+      "in",
+      "Hyderabad"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Manipal"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Ahmed",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Junaid",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Simran",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Bangalore",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Vikram",
+      "Singh",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Khan",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Priya",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hassan",
+      "at",
+      "Max"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Indore"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Verma",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Suresh",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Ravi",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Abjad",
+      "Karimi",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Imran"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Ahmedabad",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Anjali",
+      "Delhi",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rajesh",
+      "Kumar",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "AIIMS",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Kamran",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Imran",
+      "Manipal",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Abjad",
+      "Karimi",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Simran",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Manipal"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Verma",
+      "Nagpur",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Ali"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "City",
+      "Hospital",
+      "in",
+      "Kochi"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Surat",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Chennai",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Patel",
+      "Sterling",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Junaid",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Jupiter",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Vikram",
+      "Singh",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Mehta",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kamran",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Patna",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Hassan",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Hassan",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Surat"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Jupiter",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Singh",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Amit",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Khan",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sterling",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "AIIMS"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Suresh",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Neha",
+      "Gupta",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Ahmedabad"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Max",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Anita",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Rajesh",
+      "Kumar",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Manipal",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Meera",
+      "Global",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Verma"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Sanjay",
+      "at",
+      "City",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Anita",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Ahmed",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Medanta",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Suresh",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Rahul",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Lilavati",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Faisal",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Apollo",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Lilavati",
+      "in",
+      "Lucknow"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Gupta",
+      "Mumbai",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Simran",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Kamran"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Apollo",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Pooja",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rakesh",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Pooja"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Kamran",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Lilavati",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Pooja",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Abjad",
+      "Karimi"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Rahul",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Ali",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Fortis"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Mehta",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Kochi"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Jupiter"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Medanta",
+      "in",
+      "Ahmedabad"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Vikram",
+      "Singh",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Rajesh",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Alam",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nagpur",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Columbia",
+      "Asia",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Aditya",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kolkata",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Neha",
+      "Gupta",
+      "Sterling",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Sanjay",
+      "Nagpur",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Apollo",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Alam",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Anjali",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rajesh",
+      "Kumar",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Abjad",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Rahul",
+      "Lilavati",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Anjali"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Amit"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Sharma",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Pooja",
+      "Medanta",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Priya",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Lilavati",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kochi",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Khan",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Kavita",
+      "Sterling",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Pooja",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Max",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Junaid",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Kamran",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Junaid",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nagpur",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Abjad",
+      "Karimi",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Meera",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Suresh",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Gupta",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Junaid",
+      "Jaipur",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Ali",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Aditya"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Aditya",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Ravi",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kochi",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Khan",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Mumbai",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Sneha",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Amit"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Deepa",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Anjali",
+      "Bangalore",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Amit",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Bhopal"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Care",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Anita",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Vikram",
+      "Singh"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Max"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Chennai"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Verma",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Alam",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Imran",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Priya",
+      "at",
+      "Manipal"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Rakesh",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Sharma",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rainbow",
+      "Hospital",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Fortis"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Aditya"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rakesh",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kavita",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Kochi"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Indore",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kamran",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Medanta",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Bhopal",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Arjun",
+      "at",
+      "Lilavati"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Deepa",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hussain",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Singh",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Ahmedabad",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "General",
+      "Hospital",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kochi",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "General",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Abjad",
+      "Karimi",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Junaid",
+      "at",
+      "Medanta"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Sterling",
+      "in",
+      "Kochi"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Nisha",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Vikram",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Pune",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nisha",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Abjad",
+      "Karimi",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Hussain"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Rainbow",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Neha",
+      "Gupta",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hassan",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Rajesh",
+      "Kumar",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Kavita",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Care"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hassan",
+      "Chennai",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Medanta",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Manipal"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Sterling",
+      "in",
+      "Bhopal"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Patna"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "AIIMS",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rainbow",
+      "Hospital",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sterling",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nisha",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Lilavati",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kavita",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Lucknow",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rakesh",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Sonia",
+      "at",
+      "Fortis"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Mehta",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rahul",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Anjali",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Care",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Jupiter",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nagpur",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Sharma",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Meera",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Vikram",
+      "Singh",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Sonia",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Imran",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Alam",
+      "Jupiter",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Ali",
+      "Medanta",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Verma",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Singh",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Apollo",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Patna"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Ravi",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Chennai",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sterling",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Meera"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Rajesh",
+      "Kumar",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Medanta",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Lilavati"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Ahmedabad",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kamran",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Jaipur"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Care",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Pune"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Pooja"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Faisal"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Faisal",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Fortis",
+      "in",
+      "Jaipur"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Vikram",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Khan",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Nisha",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Lilavati",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Khan",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nagpur",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Hussain",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Hyderabad",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Priya",
+      "Sharma",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Columbia",
+      "Asia",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Care",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Pooja",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Simran"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rahul",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Simran"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Max"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Surat",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Lucknow"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Lucknow"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Test",
+      "Hospital",
+      "in",
+      "Ahmedabad"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Anjali",
+      "Fortis",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "General",
+      "Hospital",
+      "in",
+      "Nagpur"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Abjad",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Columbia",
+      "Asia",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Abjad",
+      "Karimi",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Amit",
+      "Patna",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Sanjay",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sir",
+      "Ganga",
+      "Ram",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Medanta"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Patel"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Kamran",
+      "at",
+      "Care"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Rakesh",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hassan",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Junaid",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Anjali",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Narayana",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Rakesh",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Hassan",
+      "Rainbow",
+      "Hospital",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Surat"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Kochi"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Verma",
+      "at",
+      "Sir",
+      "Ganga",
+      "Ram"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Pooja",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Nagpur",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rakesh",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Amit",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sir",
+      "Ganga",
+      "Ram",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Global",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Suresh",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Amit",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Priya",
+      "Sharma",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kolkata",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Rainbow",
+      "Hospital",
+      "in",
+      "Nagpur"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Anjali",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Medanta",
+      "in",
+      "Patna"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Kamran",
+      "Rainbow",
+      "Hospital",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Rahul",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rajesh",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "City",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Medanta",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Imran",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Bhopal"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Priya",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rahul",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Hussain",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Bangalore",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Rakesh",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Meera",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Fortis"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Ravi",
+      "Ahmedabad",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Kolkata"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Alam",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Kochi"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Columbia",
+      "Asia",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "AIIMS",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Abjad",
+      "Karimi",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "General",
+      "Hospital",
+      "in",
+      "Kolkata"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Any",
+      "hospital",
+      "in",
+      "Nagpur"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Fortis",
+      "in",
+      "Kochi"
+    ],
+    "ner_tags": [
+      "O",
+      "B-HOSPITAL",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Apollo",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "AIIMS",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Fortis",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Neha",
+      "Gupta",
+      "City",
+      "Hospital",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Sanjay",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hassan",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Ahmedabad",
+      "का",
+      "अस्पताल"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "City",
+      "Hospital",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Gupta",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Rahul",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Jaipur"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Hussain",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Alam",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Neha",
+      "Gupta",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Pune"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Priya",
+      "Mumbai",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Sonia",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Simran"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Verma",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "City",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Kolkata",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Amit",
+      "at",
+      "Fortis"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rahul",
+      "Bhopal",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Jupiter",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Surat"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Surat"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Mehta",
+      "KIMS",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Karan",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Priya",
+      "Sharma"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "General",
+      "Hospital"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL",
+      "I-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "City",
+      "Hospital",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Ahmed",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Imran"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Care",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Kamran",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Kavita",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Meera"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Kavita",
+      "at",
+      "Lilavati"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Anita",
+      "at",
+      "AIIMS"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Karan",
+      "Nagpur",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "General",
+      "Hospital",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Sonia",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Manipal",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Verma",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Apollo"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Anjali",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rakesh",
+      "Bangalore",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Lilavati",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Vikram",
+      "Singh",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Kavita"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Neha",
+      "Gupta",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Find",
+      "Dr",
+      "Gupta",
+      "for",
+      "me"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Deepa",
+      "AIIMS",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Khan"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Test",
+      "Hospital",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Neha",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Nisha",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Show",
+      "doctors",
+      "in",
+      "Ahmedabad"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CITY"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Abjad",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Karan",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Ravi",
+      "Kochi",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "City",
+      "Hospital",
+      "ke",
+      "doctors",
+      "dikhao"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Hussain",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Arjun"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Test",
+      "Hospital",
+      "में",
+      "बुक",
+      "करो"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Apollo",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Anjali",
+      "ka",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Verma",
+      "Sir",
+      "Ganga",
+      "Ram",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "I-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Singh"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "City",
+      "Hospital",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Aditya",
+      "ka",
+      "schedule",
+      "batao"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Abjad",
+      "Karimi",
+      "please"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Columbia",
+      "Asia",
+      "me",
+      "appointment",
+      "lo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Rakesh",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Aditya",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "need",
+      "a",
+      "doctor",
+      "at",
+      "Sterling"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Anita",
+      "Care",
+      "में"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-HOSPITAL",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Is",
+      "Dr",
+      "Hussain",
+      "available",
+      "today"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Rahul",
+      "Surat",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "book",
+      "Dr",
+      "Amit"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Ali",
+      "चाहिए"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Abjad",
+      "Karimi",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "I-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Neha",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Deepa",
+      "Jaipur",
+      "me",
+      "hai",
+      "kya"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Vikram",
+      "at",
+      "Jupiter"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Rakesh",
+      "wala",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Dr",
+      "Sharma",
+      "ka",
+      "appointment",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Hyderabad",
+      "me",
+      "hospital",
+      "dhundo"
+    ],
+    "ner_tags": [
+      "B-CITY",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Aditya",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Jupiter",
+      "के",
+      "डॉक्टर",
+      "दिखाओ"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "डॉ",
+      "Priya",
+      "का",
+      "अपॉइंटमेंट"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Rahul",
+      "ko",
+      "dikhana",
+      "hai"
+    ],
+    "ner_tags": [
+      "O",
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Priya",
+      "ka",
+      "appointment"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Patel"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "Schedule",
+      "at",
+      "Global"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-HOSPITAL"
+    ]
+  },
+  {
+    "tokens": [
+      "Book",
+      "appointment",
+      "with",
+      "Dr",
+      "Junaid"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DOCTOR"
+    ]
+  },
+  {
+    "tokens": [
+      "muje",
+      "Dr",
+      "Hassan",
+      "chahiye"
+    ],
+    "ner_tags": [
+      "O",
+      "O",
+      "B-DOCTOR",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Hussain",
+      "से",
+      "मिलना",
+      "है"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Rainbow",
+      "Hospital",
+      "hospital",
+      "me",
+      "book",
+      "karo"
+    ],
+    "ner_tags": [
+      "B-HOSPITAL",
+      "I-HOSPITAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "tokens": [
+      "Anjali",
+      "se",
+      "milna",
+      "hai"
+    ],
+    "ner_tags": [
+      "B-DOCTOR",
+      "O",
+      "O",
+      "O"
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+venv
+*.safetensors
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints
+.env
+logs/
+data/
+models/
+outputs/
+*.bin
+*.pt
+indicbert_model
+indicbert_results
+ner_model
