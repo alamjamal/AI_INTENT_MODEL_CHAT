@@ -10,6 +10,7 @@ CORS(app) # Enable CORS for all routes
 
 # Load Models
 # 1. Intent Model (FastText)
+#hello
 try:
     intent_model = fasttext.load_model("intent_model.bin")
     print("✅ Intent model loaded.")
