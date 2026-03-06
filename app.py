@@ -13,6 +13,7 @@ CORS(app) # Enable CORS for all routes
 #hello
 try:
     intent_model = fasttext.load_model("intent_model.bin")
+    test='alam'
     print("✅ Intent model loaded.")
 except Exception as e:
     print(f"❌ Failed to load intent model: {e}")
